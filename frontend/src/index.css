@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.logo {
+  height: 32px;
+  margin: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.logo-icon {
+  font-size: 24px;
+  margin-right: 8px;
+}
+
+.site-layout-background {
+  background: #fff;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #134e2a 0%, #2c7a4d 50%, #5a9e6f 100%);
+}
+
+.login-card {
+  width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.login-header h1 {
+  font-size: 28px;
+  color: #134e2a;
+  margin-bottom: 8px;
+}
+
+.login-header p {
+  color: #888;
+  font-size: 14px;
+}
+
+.page-header {
+  margin-bottom: 24px;
+}
+
+.page-header h2 {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.dashboard-stats .ant-card {
+  border-radius: 8px;
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: bold;
+  color: #2c7a4d;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: #888;
+}
+
+.pedigree-tree {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px;
+  overflow-x: auto;
+  padding: 24px;
+}
+
+.cage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 8px;
+  padding: 16px;
+}
+
+.cage-cell {
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  padding: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-height: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.cage-cell:hover {
+  border-color: #2c7a4d;
+  box-shadow: 0 2px 8px rgba(44, 122, 77, 0.15);
+}
+
+.cage-cell.occupied {
+  background: #f6ffed;
+  border-color: #52c41a;
+}
+
+.cage-cell.breeding {
+  background: #fff7e6;
+  border-color: #fa8c16;
+}
+
+.cage-cell.available {
+  background: #fafafa;
+}
+
+.cage-cell .cage-number {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+.cage-cell .cage-pigeon {
+  font-size: 13px;
+  font-weight: 500;
+}
